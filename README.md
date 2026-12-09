@@ -12,7 +12,8 @@ and a close English translation.
 - **Version I** — music by Rev. Yasuo Sawa (1918).
 - **Version II** — music by Osamu Shimizu (1952).
 
-No ownership of the melodies is claimed.
+The melodies are transcribed and presented on the live page for educational,
+non-commercial purposes. No ownership of the melodies is claimed.
 
 ## The verse
 
@@ -40,7 +41,8 @@ Please use the **Issues** tab to report:
 ## Rights holders
 
 If you hold rights to either melody and believe it should not be reproduced on the live
-page, please open an issue and it will be removed.
+page, please open an issue at <https://github.com/ashimoide/ondokusan> and it will be
+removed.
 
 ## Note
 
