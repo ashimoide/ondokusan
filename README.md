@@ -50,7 +50,7 @@ This repository intentionally contains only this README. The page and its source
 published here, so no melody data or audio code is stored in this repository. Parts of the
 page and its English translation were prepared with AI assistance and human review.
 
-You are welcome to reuse the English translation in your own work, with attribution.
+You are welcome to reuse the English translation in your own work.
 
 ---
 
