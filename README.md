@@ -1,7 +1,7 @@
 # Ondokusan — A Hymn of Gratitude
 
-Public information and issue tracker for **Ondokusan** (恩徳讃), a Jōdo Shinshū gatha —
-a hymn of gratitude.
+Public information and issue tracker for the **Ondokusan web page**, which presents
+**Ondokusan** (恩徳讃), a Jōdo Shinshū gatha — a hymn of gratitude.
 
 **Live page:** <https://ondokusan.pages.dev/>
 
@@ -24,14 +24,15 @@ non-commercial purposes. No ownership of the melodies is claimed.
 | 如来大悲の恩徳は | Nyorai daihi no ondoku wa | The grace of the Tathāgata's great compassion — |
 | 身を粉にしても報ずべし | Mi o koni shite mo hozu beshi | we must repay it, even if we grind our bodies to dust. |
 | 師主知識の恩徳も | Shishu chishiki no ondoku mo | The grace of our masters and teachers — |
-| ほねをくだきても謝すべし | Hone o kudaki te mo shasu beshi | we must give thanks, even if it means breaking our bones. |
+| 骨を砕きても謝すべし | Hone o kudaki te mo shasu beshi | we must give thanks, even if it means breaking our bones. |
 
 The English is a close translation made with AI assistance and human review. It is there
 to help the reader follow the Japanese; it is not intended to be sung.
 
 ## Issues
 
-Please use the **Issues** tab to report:
+This issue tracker is for the web page only. Please use the **Issues** tab to report
+problems with the page, such as:
 
 - broken or silent audio
 - transcription or syllable-alignment errors
